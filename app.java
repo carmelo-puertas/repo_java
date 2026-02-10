@@ -1,8 +1,7 @@
 public class app {
     public static void main(String[] args) {
         
-        System.out.println("Esto es una prueba");
-        System.out.println("Esto es una segunda prueba");
+        System.out.println(">Epi: ¡Hola Blas!");
 
     }
 }
