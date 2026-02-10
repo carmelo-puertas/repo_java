@@ -1,4 +1,4 @@
-public class Main {
+public class app {
     public static void main(String[] args) {
         
         System.out.println("Esto es una prueba");
